@@ -8,7 +8,7 @@
     "email": "support@sandscale.dev"
   },
   "homepage": "https://sandscale.dev",
-  "repository": "https://github.com/sandscale/plugins",
+  "repository": "https://github.com/sandscale/cursor-plugin",
   "license": "MIT",
   "logo": "assets/icon.png",
   "keywords": [
