@@ -1,0 +1,31 @@
+{
+  "name": "sandscale",
+  "displayName": "Sandscale",
+  "description": "Run builds, tests, installs and untrusted code in isolated Sandscale microVMs instead of on your machine, with secrets kept in Sandscale Vault.",
+  "version": "1.1.1",
+  "author": {
+    "name": "Sandscale, Inc.",
+    "email": "support@sandscale.dev"
+  },
+  "homepage": "https://sandscale.dev",
+  "repository": "https://github.com/sandscale/plugins",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "keywords": [
+    "sandbox",
+    "microvm",
+    "testing",
+    "ci",
+    "secrets",
+    "vault",
+    "mcp",
+    "cloud",
+    "build"
+  ],
+  "category": "developer-tools",
+  "rules": "./rules/",
+  "skills": "./skills/",
+  "agents": "./agents/",
+  "commands": "./commands/",
+  "mcpServers": "./mcp.json"
+}

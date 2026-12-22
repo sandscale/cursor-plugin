@@ -1,0 +1,17 @@
+{
+  "name": "sandscale",
+  "owner": {
+    "name": "Sandscale, Inc.",
+    "email": "support@sandscale.dev"
+  },
+  "metadata": {
+    "description": "The Sandscale plugin for Cursor: sandboxes, Vault and the Sandscale MCP server."
+  },
+  "plugins": [
+    {
+      "name": "sandscale",
+      "source": "./",
+      "description": "Run builds, tests, installs and untrusted code in isolated Sandscale microVMs instead of on your machine, with secrets kept in Sandscale Vault."
+    }
+  ]
+}
