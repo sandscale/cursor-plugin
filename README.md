@@ -1,6 +1,6 @@
 # Sandscale for Cursor
 
-Sandscale gives every coding agent its own machine. This Cursor plugin connects Cursor to the Sandscale remote MCP server, so the agent can start, run and stop isolated Firecracker microVM sandboxes and manage workspaces while signed in as you. It adds one always-on rule that says when to move heavy or risky work (full builds, whole test suites, installs, Docker, untrusted code, long jobs) to a Sandscale box, 17 skills, 9 commands and the `sandscale-runner` subagent.
+Sandscale gives every coding agent its own machine. This Cursor plugin connects Cursor to the Sandscale remote MCP server, so the agent can start, run and stop isolated Firecracker microVM sandboxes and manage workspaces while signed in as you. It adds one always-on rule that says when to move heavy or risky work (full builds, whole test suites, installs, Docker, untrusted code, long jobs) to a Sandscale box, 18 skills, 9 commands and the `sandscale-runner` subagent.
 
 ## Install
 
