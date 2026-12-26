@@ -80,7 +80,7 @@ This plugin contains Markdown and JSON only. It runs no code on your computer an
 
 ## Links
 
-- Docs: https://sandscale.dev/docs/guides/connect-claude-chatgpt
+- Docs: https://sandscale.dev/docs/agents/cursor
 - Pricing: https://sandscale.dev/pricing
 - Sign up: https://cloud.sandscale.dev/auth/signup
 - Support: https://sandscale.dev/support
